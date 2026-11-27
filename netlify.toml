@@ -19,3 +19,8 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+    
+[[headers]]
+  for = "/uploads/LACAN.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
